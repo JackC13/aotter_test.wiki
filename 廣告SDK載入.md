@@ -1,3 +1,7 @@
+<br />功能測試：
+ - nodeJs run 起server.js
+ - index.html 用webserver架起來
+
 <br />sdk需載入
  - ./dist/sdk.bundle.js
  - ./dist/main.css
