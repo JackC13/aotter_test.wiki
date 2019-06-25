@@ -1,6 +1,6 @@
 <br />功能測試：
- - nodeJs run 起server.js
- - index.html 用webserver架起來
+<br />1.nodeJs run 起server.js
+<br />2.index.html 用webserver架起來
 
 <br />sdk需載入
  - ./dist/sdk.bundle.js
