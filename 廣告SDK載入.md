@@ -3,8 +3,8 @@
 <br />2.index.html 用webserver工具建置
 
 <br />網頁使用sdk需載入
- - ./dist/sdk.bundle.js
- - ./dist/main.css
+ - /dist/sdk.bundle.js
+ - /dist/main.css
 
 <br />sdk簡易說明：
 <br />廣告最外層為id=ad_box class="container-fluid"的div
