@@ -2,10 +2,11 @@
 <br />1.nodeJs run 起server.js
 <br />2.index.html 用webserver工具建置
 
-<br />sdk需載入
+<br />網頁使用sdk需載入
  - ./dist/sdk.bundle.js
  - ./dist/main.css
 
+<br />sdk簡易說明：
 <br />廣告最外層為id=ad_box class="container-fluid"的div
  - ad-type=>指定顯示廣告類別(VIDEO,BANNER)，沒指定的話會全部廣告都帶出來
  - is-done=>廣告是否載入完
